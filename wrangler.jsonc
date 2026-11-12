@@ -1,0 +1,11 @@
+{
+  "name": "screan",
+  "compatibility_date": "2026-11-01",
+  "routes": [
+    { "pattern": "screan.app", "custom_domain": true },
+    { "pattern": "www.screan.app", "custom_domain": true }
+  ],
+  "assets": {
+    "directory": "."
+  }
+}

@@ -10,6 +10,10 @@ Screan is a web-based screenshot studio for App Store and Google Play listing sc
 
 Open `index.html` in a browser, or serve the folder with any static HTTP server (`python3 -m http.server`, `npx serve .`).
 
+## Deploy
+
+`wrangler deploy` (assets-only Cloudflare Worker `screan`, serves the repo root). Any new file or folder that must not be public goes in `.assetsignore`.
+
 ## Architecture
 
 Module-based vanilla JavaScript on a global `App` namespace (entry `app.js`, modules in `js/`, modular CSS in `css/`). No framework, no bundler.
@@ -21,7 +25,7 @@ Module-based vanilla JavaScript on a global `App` namespace (entry `app.js`, mod
 
 ## External dependencies (CDN)
 
-JSZip, Lucide icons, Google Fonts, Vercel Analytics.
+JSZip, Lucide icons, Google Fonts.
 
 ## Conventions
 

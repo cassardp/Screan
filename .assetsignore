@@ -1,0 +1,15 @@
+.git
+.github
+.claude
+.conductor
+.wrangler
+.vercel
+node_modules
+.DS_Store
+.gitignore
+.assetsignore
+wrangler.jsonc
+AGENTS.md
+CLAUDE.md
+README.md
+LICENSE
